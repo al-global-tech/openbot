@@ -224,8 +224,8 @@ export default function (pi) {${readKey("openrouter")}
 const BASE_URL = "https://api.martllm.com/v1";
 const LIST_TIMEOUT_MS = 5000;
 const FALLBACK = [
-  { id: "anthropic/claude-sonnet-5.5", name: "Claude Sonnet 5.5", contextWindow: 1000000, maxTokens: 128000, images: true },
-  { id: "anthropic/claude-opus-5.5", name: "Claude Opus 5.5", contextWindow: 1000000, maxTokens: 128000, images: true },
+  { id: "deepseek/deepseek-v4-pro", name: "DeepSeek V4 Pro", contextWindow: 1000000, maxTokens: 128000, images: false },
+  { id: "google/gemini-3-flash-preview", name: "Gemini 3 Flash Preview", contextWindow: 256000, maxTokens: 65536, images: true },
   { id: "moonshotai/kimi-k3.1-pro", name: "Kimi K3.1 Pro", contextWindow: 1048576, maxTokens: 128000, images: true },
   { id: "z-ai/glm-5.3", name: "GLM 5.3", contextWindow: 1000000, maxTokens: 128000, images: false },
   { id: "deepseek/deepseek-v4.1-flash", name: "DeepSeek V4.1 Flash", contextWindow: 1048576, maxTokens: 128000, images: true },

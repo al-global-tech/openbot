@@ -477,7 +477,7 @@ const AGENT_PROVIDER_DESCRIPTOR_TABLE = {
     onboardingDescription: "Many models with a MartLLM API key",
     signInMessage: "Add a MartLLM API key to continue.",
     installGuideLink: null,
-    defaultModel: "anthropic/claude-sonnet-5.5",
+    defaultModel: "deepseek/deepseek-v4-pro",
     legacyModelPrefix: null,
     authKind: "martllm",
     pickerOrder: 17,

@@ -2551,7 +2551,7 @@ registers it with `openai-completions` at `https://api.martllm.com/v1`. The exte
 factory, and Pi waits for it. It reads the public `GET /v1/models` with no key, and keeps the models
 that are on sale, call tools and are not marked `nsfw`. The list is in a `globalThis` slot, so
 `switch_session` does not read it again. When the list does not load in 5 seconds, the extension
-registers a short built-in list with the default, `anthropic/claude-sonnet-5.5`. Model ids keep the
+registers a short built-in list with the default, `deepseek/deepseek-v4-pro`. Model ids keep the
 `<lab>/<model>` form, and the picker groups them by lab as for OpenRouter. The efforts are `low`, `medium` and `high`, and only for a model that lists
 `reasoning_effort`. Peers see MartLLM from v8, as Inception.
 
